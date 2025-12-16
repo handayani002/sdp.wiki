@@ -11,3 +11,10 @@ However, practicing wardriving comes with a significant risk. Collecting locatio
 
 Thus, HuskyLog offers a secure solution that supports the robustness of a campus like the University of Connecticut. During the development of HuskyLog, our team prioritized user safety by focusing on data privacy while delivering an effective solution to unreliable Wi-Fi.
 
+## The Team's Journey
+In order to meet these expectations, there were a number of obstacles that our young developers had to overcome.
+
+1. Before developing the app, the team had to get familiar with the mobile application tech stack. This app was developed in Android Studio and coded in Java. In addition, research must be conducted beforehand to meet privacy, security, ethical, and professional concerns.
+2. On the surface level, the app should be able to capture Wi-Fi and location data via the user's mobile phone's sensors. 
+3. Then, ensure that a user's location is not being logged by perturbing it before it reaches the backend database.
+4. Finally, optimize the app so that it does not draw too much energy in order to provide an energy efficient experience.

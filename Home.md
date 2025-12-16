@@ -1,6 +1,6 @@
 # HuskyLog
 
-<img width="1280" height="400" alt="uconn_wifi_measuring" src="https://github.com/user-attachments/assets/1c4153fd-3242-408d-bfc4-a6a7ba2a1ce1" />
+<img width="1280" height="450" alt="uconn_wifi_measuring" src="https://github.com/user-attachments/assets/1c4153fd-3242-408d-bfc4-a6a7ba2a1ce1" />
 
 ## What is HuskyLog?
 On a large campus like UConn Storrs, it is hard to keep track of the entire campus's network status all at once. HuskyLog is an app that logs Wi-Fi metrics for maintenance to quickly act upon. HuskyLog leverages the AWARE framework, which enables the use of mobile device sensors in order to record data.

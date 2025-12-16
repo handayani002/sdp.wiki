@@ -13,4 +13,6 @@ In addition, ensure that your device has 'Allow background usage' enabled and un
 
 ## Validating data
 
-In order to validate that the app is correctly logging data and sending it the backend, you can export 
+In order to validate that the app is correctly logging data and sending it the backend, you can export data. With the downloaded data, you can check if the tables are populated with info from your device.
+
+![IMG_3017](https://github.com/user-attachments/assets/ce9a8119-c681-41ae-8716-7824675d0da8)

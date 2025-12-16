@@ -6,7 +6,14 @@
 On a large campus like UConn Storrs, it is hard to keep track of the entire campus's network status all at once. HuskyLog is an app that logs Wi-Fi metrics for maintenance to quickly act upon. HuskyLog leverages the AWARE framework, which enables the use of mobile device sensors in order to record data.
 
 ### History of HuskyLog
-HuskyLog was brought to life in 2026 by a group of students at UConn studying computer science. UConn needed a way to locate poor internet connection on campus, without infringing on the privacy of their users.
+UConn needed a way to locate poor internet connection on campus, without infringing on the privacy of their users. In order to meet this demand, HuskyLog was brought to life in 2026 by a group of students at UConn studying computer science working under advisor Bing Wang.
+
+These students are:
+* Tam Nguyen (Manager)
+* Nick Garcia
+* Brionna Hall
+* Alex Moses
+* Adam Putra
 
 ## What is HuskyLog For?
 HuskyLog does the following:
